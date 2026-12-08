@@ -1,18 +1,7 @@
 ### Hi there 👋
 
-- 🔭 I’m currently working on building my technical skills in Data Analytics.
+Data Annotation Specialist and Operational Subject Matter Expert with practical experience supporting AI and machine learning projects across 3D data annotation, egocentric video annotation, robotic video review, and voice data collection.
 
-- 🌱 I’m currently learning Data Analytics, with a focus on Microsoft Excel and Power BI in the NG30 Days of Learning.
+Experienced in 3D mesh alignment, pose alignment, human-object interaction annotation, action labelling, video review and speech data collection. Skilled in interpreting complex annotation guidelines, identifying and correcting annotation errors, evaluating data quality and maintaining consistency across annotation workflows.
 
-- 👯 I’m looking to collaborate on everything Data Analytics and projects.
-
-- 🤔 I’m looking for help with breaking down technical concepts, working on live projects. I am looking for remote or on-site internship role in Data Analytics. 
-
-- 💬 Ask me about my learning journey, proficiency in Data Analytics tools. 
-
-- 📫 How to reach me: https://twitter.com/_elemawusi
-
-- 😄 Pronouns: She/Her/Hers
-
-- ⚡ Fun fact: I love singing, even though my voice isn't so melodious 😂
-
+Currently working in an Operational SME capacity, providing technical guidance, annotator training, coaching, quality audits and performance feedback. Brings a strong analytical approach, attention to detail and experience working with structured data and complex project requirements.
